@@ -80,7 +80,7 @@ Cleaning ignores pixels with S1 values below -35 dB (scene-border noise) and per
 | GEE exports (S1, S2, terrain, hydrology, JRC, WorldCover, CHIRPS, labels) | Done |
 | Data QC and label cleaning, spatial split (`prepare_data.py`) | Done and tested |
 | Baselines (`baseline_gbm.py`) | Written; first run was interrupted, so **no numbers yet** |
-| U-Net, hybrid model, training, prediction (`models.py`, `dataset.py`, `train.py`, `predict.py`) | Written, **not yet run**: run the smoke test first (task 1) |
+| U-Net, hybrid model, training, prediction (`models.py`, `dataset.py`, `train.py`, `predict.py`) | Smoke-tested on an RTX 2050 (4 GB): 5 steps each of hybrid, U-Net and an ablation, plus `predict.py`. All run end to end, about 9 s per 5 steps at batch 8. **No real training yet.** |
 | Cleaner labels (`n_water_dates`) | Not started, needs a GEE change (task 6) |
 | Validation against NRSC Bhuvan / NDEM maps | Not started (task 7) |
 
